@@ -11,7 +11,7 @@ let pg = Number(findGetParameter("pg")); //make "pg" mean the current page numbe
 ////////////////////////
 
 //REALLY IMPORTANT ONES
-const maxpg = 9; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
+const maxpg = 10; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
 //YOU MUST UPDATE THIS NUMBER EVERY TIME YOU ADD A NEW PAGE or else it wont display the most recent page
 
 // COMIC PAGE SETTINGS
@@ -131,6 +131,14 @@ const pgData = [
         altText: "",
         imageFiles: 4,
         authorNotes: ``,
+    },
+    {
+        pgNum: 10,
+        title: "It Came From Beneath Our School, Pt. 10",
+        date: writeDate(2026, 12, 12),
+        altText: "",
+        imageFiles: 4,
+        authorNotes: `Special thanks to Rachel Montero for her work on the Dreadlob model. You can see more of her work on <a href="https://bsky.app/profile/gmad.bsky.social">BlueSky!</a>`,
     },
 ];
 
